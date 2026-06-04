@@ -32,7 +32,7 @@ class SocialiteController extends Controller
             $user->restore();
         }
 
-        Auth::login($user, true);
+        Auth::login($user);
 
         // Redirect based on role
         return match($user->role) {
